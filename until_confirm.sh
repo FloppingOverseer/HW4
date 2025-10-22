@@ -1,5 +1,6 @@
 #!/bin/bash
 read p "Type YES: " input
-until [ "$input" = "YES" ]; do
-    read -p "Type YES, you buffoon: " input
+until [ "$input" = "YES" ] || [ "$input" = "Yes" ] || [ "$input" = "yes" ]; do
+    read -p "Type YES, you utter buffoon: " input
 done
+
