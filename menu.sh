@@ -1,4 +1,5 @@
 #!/bin/bash
+while true; do
 echo "1) Show current date"
 echo "2) Show current directory"
 echo "3) Show logged-in users"
@@ -17,7 +18,8 @@ case $choice in
         who
         ;;
     4)
+	"Exiting menu..."
         exit 0
         ;;
 esac
-
+done
