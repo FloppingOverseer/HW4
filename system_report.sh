@@ -7,6 +7,7 @@ show_disk() {
 }
 show_uptime
 show_disk
+while true; do
 echo "1) Show system uptime"
 echo "2) Show disk usage"
 echo "3) Exit"
@@ -28,4 +29,4 @@ case $choice in
         echo "Invalid choice. Please select 1-3."
         ;;
 esac
-
+done
